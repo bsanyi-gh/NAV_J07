@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_J07" info="Bejelentés GTIN szám törzsadat változásról, valamint hatósági termékazonosító-szám igénylésről és változásról" mainDocumentId="NAV_J07" major="2" minor="19" mukodesiMod="NORMAL" name="NAV_J07" templateType="single" tipus="VALTOZAS_BEJELENTO" webDefaultLength="4" webInfo="Bejelentés GTIN szám törzsadat változásról, valamint hatósági termékazonosító-szám igénylésről és változásról" webName="NAV_J07" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_J07" info="Bejelentés GTIN szám törzsadat változásról, valamint hatósági termékazonosító-szám igénylésről és változásról" mainDocumentId="NAV_J07" major="2" minor="20" mukodesiMod="NORMAL" name="NAV_J07" templateType="single" tipus="VALTOZAS_BEJELENTO" webDefaultLength="4" webInfo="Bejelentés GTIN szám törzsadat változásról, valamint hatósági termékazonosító-szám igénylésről és változásról" webName="NAV_J07" webOnell="false">
     <Form id="NAV_J07" name="NAV_J07" webDefaultLength="4" webInfo="Bejelentés GTIN szám törzsadat változásról, valamint hatósági termékazonosító-szám igénylésről és változásról" webName="NAV_J07">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -4858,7 +4858,6 @@
             <Value>Királyszentistván;8195</Value>
             <Value>Litér;8196</Value>
             <Value>Veszprém;8200</Value>
-            <Value>Nagyvázsony;8200</Value>
             <Value>Veszprém;8201</Value>
             <Value>Veszprém;8202</Value>
             <Value>Veszprém;8204</Value>
@@ -6149,176 +6148,176 @@
             </TileMenus>
         </Menu>
         <Message id="1" msgLevel="fatalerror">
-            <CalcId>101000</CalcId>
-            <CalcId>101001</CalcId>
-            <CalcId>101002</CalcId>
-            <CalcId>101003</CalcId>
-            <CalcId>101004</CalcId>
-            <CalcId>101005</CalcId>
-            <CalcId>101006</CalcId>
-            <CalcId>101007</CalcId>
-            <CalcId>101008</CalcId>
-            <CalcId>101009</CalcId>
-            <CalcId>101010</CalcId>
-            <CalcId>101011</CalcId>
-            <CalcId>101012</CalcId>
-            <CalcId>101013</CalcId>
-            <CalcId>101014</CalcId>
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100012</CalcId>
+            <CalcId>100013</CalcId>
+            <CalcId>100014</CalcId>
+            <CalcId>100015</CalcId>
             <Msg>[Alkoholtermék adatok/Alkoholtermék GTIN számhoz, hatósági termékazonosító-számhoz tartozó adatai] Ha a "Termék neve", "Űrmérték" , "Alkoholtartalom" , "KN-kód" , "Fajtakód" , "Karb.jel" , "Érvényesség" mező bármelyikét kitöltötte, akkor a sorban minden mezőt ki kell tölteni a felsoroltak közül!  (Hibakód=&lt;M037&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="fatalerror">
-            <CalcId>101015</CalcId>
-            <CalcId>101016</CalcId>
-            <CalcId>101017</CalcId>
-            <CalcId>101018</CalcId>
-            <CalcId>101019</CalcId>
-            <CalcId>101020</CalcId>
-            <CalcId>101021</CalcId>
-            <CalcId>101022</CalcId>
-            <CalcId>101023</CalcId>
-            <CalcId>101024</CalcId>
-            <CalcId>101025</CalcId>
-            <CalcId>101026</CalcId>
-            <CalcId>101027</CalcId>
-            <CalcId>101028</CalcId>
-            <CalcId>101029</CalcId>
+            <CalcId>100016</CalcId>
+            <CalcId>100017</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100019</CalcId>
+            <CalcId>100020</CalcId>
+            <CalcId>100021</CalcId>
+            <CalcId>100022</CalcId>
+            <CalcId>100023</CalcId>
+            <CalcId>100024</CalcId>
+            <CalcId>100025</CalcId>
+            <CalcId>100026</CalcId>
+            <CalcId>100027</CalcId>
+            <CalcId>100028</CalcId>
+            <CalcId>100029</CalcId>
+            <CalcId>100030</CalcId>
             <Msg>[Dohánytermék adatok/Dohánytermék GTIN számhoz, hatósági termékazonosító-számhoz tartozó adatai] Ha a "Termék neve", "Fogyasztói csomagolásban lévő dohánygyártmány menny." , "Dohánygyártmány besorolás" , "KN-kód" , "Fajtakód" , "Karb.jel" , "Érvényesség" mező bármelyikét kitöltötte, akkor a sorban minden mezőt ki kell tölteni a felsoroltak közül!  (Hibakód=&lt;M038&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="fatalerror">
-            <CalcId>101030</CalcId>
-            <CalcId>101031</CalcId>
-            <CalcId>101032</CalcId>
-            <CalcId>101033</CalcId>
-            <CalcId>101034</CalcId>
-            <CalcId>101035</CalcId>
-            <CalcId>101036</CalcId>
-            <CalcId>101037</CalcId>
-            <CalcId>101038</CalcId>
-            <CalcId>101039</CalcId>
-            <CalcId>101040</CalcId>
-            <CalcId>101041</CalcId>
-            <CalcId>101042</CalcId>
-            <CalcId>101043</CalcId>
-            <CalcId>101044</CalcId>
+            <CalcId>100031</CalcId>
+            <CalcId>100032</CalcId>
+            <CalcId>100033</CalcId>
+            <CalcId>100034</CalcId>
+            <CalcId>100035</CalcId>
+            <CalcId>100036</CalcId>
+            <CalcId>100037</CalcId>
+            <CalcId>100038</CalcId>
+            <CalcId>100039</CalcId>
+            <CalcId>100040</CalcId>
+            <CalcId>100041</CalcId>
+            <CalcId>100042</CalcId>
+            <CalcId>100043</CalcId>
+            <CalcId>100044</CalcId>
+            <CalcId>100045</CalcId>
             <Msg>[Dohánytermék adatok/Dohánytermék GTIN számhoz, hatósági termékazonosító-számhoz tartozó adatai] Ha a "GTIN/hatósági termékazonosító-szám" mező üres, akkor a "Karb.jel"mező értéke csak "U" lehet!  (Hibakód=&lt;M039&gt;)</Msg>
         </Message>
         <Message id="4" msgLevel="fatalerror">
-            <CalcId>101045</CalcId>
-            <CalcId>101046</CalcId>
-            <CalcId>101047</CalcId>
-            <CalcId>101048</CalcId>
-            <CalcId>101049</CalcId>
-            <CalcId>101050</CalcId>
-            <CalcId>101051</CalcId>
-            <CalcId>101052</CalcId>
-            <CalcId>101053</CalcId>
-            <CalcId>101054</CalcId>
-            <CalcId>101055</CalcId>
-            <CalcId>101056</CalcId>
-            <CalcId>101057</CalcId>
-            <CalcId>101058</CalcId>
-            <CalcId>101059</CalcId>
+            <CalcId>100046</CalcId>
+            <CalcId>100047</CalcId>
+            <CalcId>100048</CalcId>
+            <CalcId>100049</CalcId>
+            <CalcId>100050</CalcId>
+            <CalcId>100051</CalcId>
+            <CalcId>100052</CalcId>
+            <CalcId>100053</CalcId>
+            <CalcId>100054</CalcId>
+            <CalcId>100055</CalcId>
+            <CalcId>100056</CalcId>
+            <CalcId>100057</CalcId>
+            <CalcId>100058</CalcId>
+            <CalcId>100059</CalcId>
+            <CalcId>100060</CalcId>
             <Msg>[Nyomtatvány] P02 lapon a cigaretta esetében a csomagolásban levő dohánygyártmány mennyisége nem lehet kevesebb, mint 20. (Hibakód=&lt;80/&gt;)</Msg>
         </Message>
         <Message id="5" msgLevel="fatalerror">
-            <CalcId>101060</CalcId>
-            <CalcId>101061</CalcId>
-            <CalcId>101062</CalcId>
-            <CalcId>101063</CalcId>
-            <CalcId>101064</CalcId>
-            <CalcId>101065</CalcId>
-            <CalcId>101066</CalcId>
-            <CalcId>101067</CalcId>
-            <CalcId>101068</CalcId>
-            <CalcId>101069</CalcId>
-            <CalcId>101070</CalcId>
-            <CalcId>101071</CalcId>
-            <CalcId>101072</CalcId>
-            <CalcId>101073</CalcId>
-            <CalcId>101074</CalcId>
+            <CalcId>100061</CalcId>
+            <CalcId>100062</CalcId>
+            <CalcId>100063</CalcId>
+            <CalcId>100064</CalcId>
+            <CalcId>100065</CalcId>
+            <CalcId>100066</CalcId>
+            <CalcId>100067</CalcId>
+            <CalcId>100068</CalcId>
+            <CalcId>100069</CalcId>
+            <CalcId>100070</CalcId>
+            <CalcId>100071</CalcId>
+            <CalcId>100072</CalcId>
+            <CalcId>100073</CalcId>
+            <CalcId>100074</CalcId>
+            <CalcId>100075</CalcId>
             <Msg>[Nyomtatvány] P02 lapon a cigaretta esetében a csomagolásban levő dohánygyártmány mennyisége nem lehet több,  mint 25. (Hibakód=&lt;81/&gt;)</Msg>
         </Message>
         <Message id="6" msgLevel="fatalerror">
-            <CalcId>101075</CalcId>
-            <CalcId>101076</CalcId>
-            <CalcId>101077</CalcId>
-            <CalcId>101078</CalcId>
-            <CalcId>101079</CalcId>
-            <CalcId>101080</CalcId>
-            <CalcId>101081</CalcId>
-            <CalcId>101082</CalcId>
-            <CalcId>101083</CalcId>
-            <CalcId>101084</CalcId>
-            <CalcId>101085</CalcId>
-            <CalcId>101086</CalcId>
-            <CalcId>101087</CalcId>
-            <CalcId>101088</CalcId>
-            <CalcId>101089</CalcId>
+            <CalcId>100076</CalcId>
+            <CalcId>100077</CalcId>
+            <CalcId>100078</CalcId>
+            <CalcId>100079</CalcId>
+            <CalcId>100080</CalcId>
+            <CalcId>100081</CalcId>
+            <CalcId>100082</CalcId>
+            <CalcId>100083</CalcId>
+            <CalcId>100084</CalcId>
+            <CalcId>100085</CalcId>
+            <CalcId>100086</CalcId>
+            <CalcId>100087</CalcId>
+            <CalcId>100088</CalcId>
+            <CalcId>100089</CalcId>
+            <CalcId>100090</CalcId>
             <Msg>[Nyomtatvány] P02 lapon a fogyasztási dohány esetében a csomagolásban levő dohánygyártmány mennyisége nem lehet kevesebb, mint 30. (Hibakód=&lt;82/&gt;)</Msg>
         </Message>
         <Message id="7" msgLevel="fatalerror">
-            <CalcId>101090</CalcId>
-            <CalcId>101091</CalcId>
-            <CalcId>101092</CalcId>
-            <CalcId>101093</CalcId>
-            <CalcId>101094</CalcId>
-            <CalcId>101095</CalcId>
-            <CalcId>101096</CalcId>
-            <CalcId>101097</CalcId>
-            <CalcId>101098</CalcId>
-            <CalcId>101099</CalcId>
-            <CalcId>101100</CalcId>
-            <CalcId>101101</CalcId>
-            <CalcId>101102</CalcId>
-            <CalcId>101103</CalcId>
-            <CalcId>101104</CalcId>
+            <CalcId>100091</CalcId>
+            <CalcId>100092</CalcId>
+            <CalcId>100093</CalcId>
+            <CalcId>100094</CalcId>
+            <CalcId>100095</CalcId>
+            <CalcId>100096</CalcId>
+            <CalcId>100097</CalcId>
+            <CalcId>100098</CalcId>
+            <CalcId>100099</CalcId>
+            <CalcId>100100</CalcId>
+            <CalcId>100101</CalcId>
+            <CalcId>100102</CalcId>
+            <CalcId>100103</CalcId>
+            <CalcId>100104</CalcId>
+            <CalcId>100105</CalcId>
             <Msg>[Nyomtatvány] P02 lapon a fogyasztási dohány esetében a csomagolásban levő dohánygyártmány mennyisége nem lehet több, mint 50. (Hibakód=&lt;83/&gt;)</Msg>
         </Message>
         <Message id="8" msgLevel="fatalerror">
-            <CalcId>101105</CalcId>
+            <CalcId>100</CalcId>
             <CalcId>131</CalcId>
             <Msg>[Bejelentés azonosítás/Bejelentés azonosítása] Ha a "Hiánypótlás/Újraküldés felhívás alapján" mezőt kitöltötte, akkor a "Hivatkozott ügyszám" mezőt is ki kell tölteni!  (Hibakód=&lt;M040&gt;)</Msg>
         </Message>
         <Message id="9" msgLevel="fatalerror">
-            <CalcId>101106</CalcId>
-            <CalcId>101107</CalcId>
-            <CalcId>101108</CalcId>
-            <CalcId>101109</CalcId>
-            <CalcId>101110</CalcId>
-            <CalcId>101111</CalcId>
-            <CalcId>101112</CalcId>
-            <CalcId>101113</CalcId>
-            <CalcId>101114</CalcId>
-            <CalcId>101115</CalcId>
-            <CalcId>101116</CalcId>
-            <CalcId>101117</CalcId>
-            <CalcId>101118</CalcId>
-            <CalcId>101119</CalcId>
-            <CalcId>101120</CalcId>
+            <CalcId>100106</CalcId>
+            <CalcId>100107</CalcId>
+            <CalcId>100108</CalcId>
+            <CalcId>100109</CalcId>
+            <CalcId>100110</CalcId>
+            <CalcId>100111</CalcId>
+            <CalcId>100112</CalcId>
+            <CalcId>100113</CalcId>
+            <CalcId>100114</CalcId>
+            <CalcId>100115</CalcId>
+            <CalcId>100116</CalcId>
+            <CalcId>100117</CalcId>
+            <CalcId>100118</CalcId>
+            <CalcId>100119</CalcId>
+            <CalcId>100120</CalcId>
             <Msg>[Dohánygyártmány adatok/Dohánytermék GTIN számhoz, hatósági termékazonosító-számhoz tartozó adatai ] A besorolt dohánygyártmány és a fajtakód nem tartozik össze. 7A-070, 7B-071, 7C-072, 7D-086, 7E-087,  (Hibakód=&lt;M042&gt;)</Msg>
         </Message>
         <Message id="10" msgLevel="fatalerror">
-            <CalcId>101121</CalcId>
-            <CalcId>101122</CalcId>
-            <CalcId>101123</CalcId>
-            <CalcId>101124</CalcId>
-            <CalcId>101125</CalcId>
-            <CalcId>101126</CalcId>
-            <CalcId>101127</CalcId>
-            <CalcId>101128</CalcId>
-            <CalcId>101129</CalcId>
-            <CalcId>101130</CalcId>
-            <CalcId>101131</CalcId>
-            <CalcId>101132</CalcId>
-            <CalcId>101133</CalcId>
-            <CalcId>101134</CalcId>
-            <CalcId>101135</CalcId>
+            <CalcId>100121</CalcId>
+            <CalcId>100122</CalcId>
+            <CalcId>100123</CalcId>
+            <CalcId>100124</CalcId>
+            <CalcId>100125</CalcId>
+            <CalcId>100126</CalcId>
+            <CalcId>100127</CalcId>
+            <CalcId>100128</CalcId>
+            <CalcId>100129</CalcId>
+            <CalcId>100130</CalcId>
+            <CalcId>100131</CalcId>
+            <CalcId>100132</CalcId>
+            <CalcId>100133</CalcId>
+            <CalcId>100134</CalcId>
+            <CalcId>100135</CalcId>
             <Msg>[Dohánygyártmány adatok/Dohánytermék GTIN számhoz, hatósági termékazonosító-számhoz tartozó adatai ] Hevített terméknél a fajtakód 090 vagy 091 lehet!  (Hibakód=&lt;M043&gt;)</Msg>
         </Message>
         <Message id="11" msgLevel="error">
-            <CalcId>101136</CalcId>
-            <CalcId>100002</CalcId>
-            <CalcId>100003</CalcId>
+            <CalcId>100136</CalcId>
+            <CalcId>100137</CalcId>
+            <CalcId>100138</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
         <Message id="12" msgLevel="fatalerror">
@@ -6742,12 +6741,12 @@
             <Msg>[Dohánytermék adatok/Dohánytermék GTIN számhoz, hatósági termékazonosító-számhoz tartozó adatai] A GTIN/hatósági termékazonosító számhoz tartozó érvényesség kezdete korábbi, mint a mai nap!  (Hibakód=&lt;M033&gt;)</Msg>
         </Message>
         <Message id="54" msgLevel="error">
-            <CalcId>100005</CalcId>
-            <CalcId>100009</CalcId>
-            <CalcId>100006</CalcId>
-            <CalcId>100010</CalcId>
-            <CalcId>100007</CalcId>
-            <CalcId>100008</CalcId>
+            <CalcId>100140</CalcId>
+            <CalcId>100144</CalcId>
+            <CalcId>100141</CalcId>
+            <CalcId>100145</CalcId>
+            <CalcId>100142</CalcId>
+            <CalcId>100143</CalcId>
             <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
         </Message>
         <SearchFieldGroupId>120002</SearchFieldGroupId>
